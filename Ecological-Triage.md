@@ -1,4 +1,4 @@
-Ecological Interface Design (EID) is a specialized framework for designing [human-machine interfaces]() specifically for complex, high-consequence environments—like the national security and intelligence triage settings described in the AiTASHA project.
+Ecological Interface Design (EID) is a specialized framework for designing [human-machine interfaces](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/human-machine-interfaces) specifically for complex, high-consequence environments—like the national security and intelligence triage settings described in the AiTASHA project.
 +3
 
 Rather than focusing on what a user wants to see (user-centered design), EID focuses on the constraints of the work environment itself (work-domain-centered design).
