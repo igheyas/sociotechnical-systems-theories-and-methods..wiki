@@ -7,4 +7,4 @@ Welcome to the sociotechnical-systems-theories-and-methods. wiki!
 
 # Presentation Topic
 
-[1. Cognitive Task Analysis]()
+[1. Cognitive Task Analysis](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Cognitive-Task-Analysis)
