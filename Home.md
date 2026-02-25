@@ -9,4 +9,4 @@ Welcome to the sociotechnical-systems-theories-and-methods. wiki!
 
 [1. Cognitive Task Analysis](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Cognitive-Task-Analysis)
 
-[2. Work Domain Analysis]()
+[2. Work Domain Analysis](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Work-Domain-Analysis-(WDA))
