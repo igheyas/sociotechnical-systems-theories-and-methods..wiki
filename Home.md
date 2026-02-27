@@ -14,3 +14,5 @@ Welcome to the sociotechnical-systems-theories-and-methods. wiki!
 [3. Distributed situation Awareness](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Distributed-Situation-Awareness)
 
 [Socio-Technical Theories and Methods](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Socio-Technical-Theories-and-Methods-Final)
+
+[Human factors](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/human-factors)
