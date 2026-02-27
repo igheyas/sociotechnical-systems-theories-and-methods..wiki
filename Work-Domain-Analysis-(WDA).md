@@ -1,3 +1,128 @@
+Good question — and you’re very close.
+
+Work Domain Analysis (WDA) is related to system analysis, but it is more specific and more structured.
+
+It comes from Cognitive Work Analysis (CWA) and is widely used in safety-critical systems (aviation, defence, healthcare, nuclear systems).
+
+Let me explain it clearly.
+
+🔷 What Is Work Domain Analysis (WDA)?
+
+Work Domain Analysis is a method used to understand:
+
+What the system is, what constraints it operates under, and what must be achieved — independent of any specific person or procedure.
+
+It does NOT start with:
+
+“What does the operator do?”
+
+“What is the current workflow?”
+
+Instead it starts with:
+
+What is the purpose of the system, and what constraints shape behaviour?
+
+🔷 Is It System Analysis?
+
+Yes — but not just technical system analysis.
+
+It analyses a socio-technical system, meaning:
+
+Technology
+
+Humans
+
+Organisational constraints
+
+Environment
+
+Goals
+
+Safety requirements
+
+It is deeper than a simple component diagram.
+
+🔷 Core Idea of WDA
+
+WDA models the system using an “Abstraction Hierarchy”.
+
+This hierarchy answers five levels of questions:
+
+1️⃣ Functional Purpose
+→ Why does the system exist?
+(e.g., Protect national infrastructure)
+
+2️⃣ Values & Priority Measures
+→ What defines success?
+(e.g., minimise risk, maintain availability)
+
+3️⃣ Purpose-Related Functions
+→ What must the system do?
+(e.g., detect intrusion, verify credibility)
+
+4️⃣ Object-Related Processes
+→ How do components behave?
+(e.g., evidence fusion, belief updating)
+
+5️⃣ Physical Objects
+→ What physical/digital components exist?
+(e.g., sensors, analysts, AI modules)
+
+🔷 What WDA Focuses On
+
+WDA focuses on:
+
+Constraints
+
+Relationships between components
+
+Dependencies
+
+What must hold true for safe operation
+
+It does not focus on:
+
+Specific people
+
+Specific tasks
+
+Specific workflows
+
+That comes later in Cognitive Task Analysis.
+
+🔷 How This Relates to AiTASHA
+
+In your project:
+
+You could use WDA to:
+
+Map the defence decision ecosystem
+
+Define system purposes (e.g., defensible triage)
+
+Identify constraints (uncertainty tolerance, accountability)
+
+Map relationships between credibility layer, DBN ensemble, and human teams
+
+Clarify authority boundaries
+
+That would strengthen your human-factors alignment.
+
+🔷 Simple Interview Answer
+
+If they ask:
+
+“What is Work Domain Analysis?”
+
+You can say:
+
+“Work Domain Analysis is a human factors method used to model the structure and constraints of a socio-technical system. It focuses on system purposes, functions, and relationships rather than specific tasks. It helps ensure that system design aligns with operational goals and safety constraints.”
+
+🔷 Even Shorter Version
+
+“Work Domain Analysis examines the goals, constraints, and structure of a socio-technical system to ensure design supports safe and effective decision-making.”
+
+# WDA
 Work Domain Analysis (WDA) is a method from Cognitive Work Analysis used to understand a complex sociotechnical system by modelling the constraints and purposes that shape work — independent of any single person’s preferred procedure.
 
 In AiTASHA terms: CTA captures how analysts currently think.
