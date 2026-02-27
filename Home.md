@@ -16,3 +16,5 @@ Welcome to the sociotechnical-systems-theories-and-methods. wiki!
 [Socio-Technical Theories and Methods](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Socio-Technical-Theories-and-Methods-Final)
 
 [Human factors](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/human-factors)
+
+[Ecological Interface](https://github.com/igheyas/sociotechnical-systems-theories-and-methods./wiki/Ecological-Interface)
